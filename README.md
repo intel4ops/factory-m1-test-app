@@ -22,6 +22,16 @@ uvicorn app.main:app --reload
 
 Open `http://localhost:8000/health`.
 
+The backend also exposes `GET http://localhost:8000/version`, which returns:
+
+```json
+{
+  "service": "factory-m1-test-app",
+  "version": "0.1.0",
+  "environment": "test"
+}
+```
+
 Run backend checks:
 
 ```bash
@@ -63,4 +73,3 @@ The frontend is available at `http://localhost:8080`; the backend is available a
 ## Factory control files
 
 Factory task definitions belong in `.factory/tasks`. Execution results and handoff evidence belong in `.factory/reports`.
-
